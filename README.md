@@ -34,8 +34,8 @@ lms-backend-django-main/
 
 1. Clone the repository
    ```bash
-   git clone <repository-url>
-   cd lms-backend-django-main
+   git clone https://github.com/Bhavana-Reddy-Seelam/LMS-API.git
+   cd LMS_API
    ```
 
 2. Create and activate a virtual environment
